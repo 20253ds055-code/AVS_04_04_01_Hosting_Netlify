@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de usuario — AVS.04.04.01</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="logo">AV</div>
+    <h1>Aplicación Web — Registro de usuario</h1>
+    <p>AVS.04.04.01 · Publicación en Netlify</p>
+  </header>
+
+  <main class="contenedor">
+    <section class="tarjeta">
+      <h2>Crear una cuenta</h2>
+      <p class="descripcion">
+        Llena los 4 campos para registrarte. Todos son obligatorios.
+      </p>
+
+      <div id="mensaje" class="mensaje" role="alert"></div>
+
+      <form id="formRegistro" novalidate>
+        <!-- Campo 1: clave de usuario (clave_u en la base de datos) -->
+        <div class="campo">
+          <label for="clave">Nombre de usuario (clave)</label>
+          <input type="text" id="clave" name="clave"
+                 placeholder="Ejemplo: victor2025" required>
+        </div>
+
+        <!-- Campo 2: correo (correo_u en la base de datos) -->
+        <div class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo"
+                 placeholder="ejemplo@utez.edu.mx" required>
+        </div>
+
+        <!-- Campo 3: contraseña (contra_u en la base de datos) -->
+        <div class="campo">
+          <label for="contra">Contraseña</label>
+          <input type="password" id="contra" name="contra"
+                 placeholder="Mínimo 6 caracteres" required>
+        </div>
+
+        <!-- Campo 4: perfil (perfil_id en la base de datos) -->
+        <div class="campo">
+          <label for="perfil">Perfil</label>
+          <select id="perfil" name="perfil" required>
+            <option value="">Elige un perfil…</option>
+            <option value="1">Administrador</option>
+            <option value="2">Usuario</option>
+          </select>
+        </div>
+
+        <button class="boton" type="submit">Registrarme</button>
+      </form>
+
+      <a class="boton-secundario" href="index.html">
+        Ya tengo cuenta, quiero iniciar sesión
+      </a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    Víctor Manuel Ocampo Spíndola · 20253DS055 · Aplicaciones Web · UTEZ
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

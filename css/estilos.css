@@ -1,0 +1,329 @@
+/* ============================================================
+   estilos.css — AVS.04.04.01 Carga de una aplicación web en un host
+   Hoja de estilos única para index.html, registro.html y
+   principal.html. Diseño flexible (flexbox) + media queries.
+   Paleta: verde UTEZ (#006341) y gris claro de fondo.
+   ============================================================ */
+
+/* ---------- Base: se aplica a todas las páginas ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #222222;
+  background-color: #f2f4f3;
+  min-height: 100vh;
+}
+
+/* ---------- Encabezado común ---------- */
+.encabezado {
+  background-color: #006341;
+  color: #ffffff;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.encabezado h1 {
+  font-size: 1.4rem;
+}
+
+.encabezado p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #006341;
+  font-weight: bold;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- Contenedor centrado (flexible) ---------- */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 16px;
+}
+
+/* ---------- Tarjeta del formulario ---------- */
+.tarjeta {
+  background-color: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+  padding: 28px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.tarjeta h2 {
+  color: #006341;
+  margin-bottom: 8px;
+  font-size: 1.3rem;
+}
+
+.tarjeta .descripcion {
+  color: #555555;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* ---------- Campos del formulario ---------- */
+.campo {
+  margin-bottom: 16px;
+}
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid #b3b3b3;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: 2px solid #006341;
+  border-color: #006341;
+}
+
+/* ---------- Botones ---------- */
+.boton {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #006341;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background-color: #004d33;
+}
+
+.boton-secundario {
+  display: block;
+  text-align: center;
+  margin-top: 14px;
+  color: #006341;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.boton-secundario:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Mensajes de error y de éxito ---------- */
+.mensaje {
+  display: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+.mensaje.error {
+  display: block;
+  background-color: #fdecea;
+  color: #a50e0e;
+  border: 1px solid #f5c6c2;
+}
+
+.mensaje.exito {
+  display: block;
+  background-color: #e6f4ea;
+  color: #137333;
+  border: 1px solid #a8dab5;
+}
+
+/* ---------- Pantalla principal ---------- */
+.barra-menu {
+  background-color: #006341;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 24px;
+}
+
+.barra-menu nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 18px;
+}
+
+.barra-menu nav a:hover {
+  text-decoration: underline;
+}
+
+.usuario-menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.foto-perfil {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #006341;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.boton-salir {
+  background-color: #ffffff;
+  color: #006341;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ---------- Lista de productos ---------- */
+.panel {
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.panel h2 {
+  color: #006341;
+  margin-bottom: 16px;
+}
+
+.productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.producto {
+  background-color: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 12px;
+  padding: 16px;
+  flex: 1 1 220px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.producto h3 {
+  color: #006341;
+  margin-bottom: 6px;
+}
+
+.producto p {
+  color: #555555;
+  font-size: 0.95rem;
+}
+
+.producto .precio {
+  color: #222222;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 8px;
+}
+
+/* ---------- Pie de página ---------- */
+.pie {
+  text-align: center;
+  color: #777777;
+  font-size: 0.85rem;
+  padding: 24px 16px;
+}
+
+/* ============================================================
+   MEDIA QUERIES — el diseño se adapta al tamaño de pantalla
+   ============================================================ */
+
+/* Tabletas y pantallas medianas: hasta 768 px de ancho */
+@media (max-width: 768px) {
+  .encabezado h1 {
+    font-size: 1.15rem;
+  }
+
+  .contenedor {
+    padding: 20px 12px;
+  }
+
+  .tarjeta {
+    padding: 20px;
+  }
+
+  .barra-menu nav a {
+    margin-right: 12px;
+  }
+
+  .productos {
+    gap: 12px;
+  }
+}
+
+/* Celulares: hasta 480 px de ancho */
+@media (max-width: 480px) {
+  body {
+    font-size: 15px;
+  }
+
+  .encabezado {
+    padding: 12px 16px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .tarjeta {
+    padding: 16px;
+    border-radius: 8px;
+  }
+
+  .barra-menu {
+    padding: 10px 16px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .usuario-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .producto {
+    flex: 1 1 100%;
+  }
+}

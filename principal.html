@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pantalla principal — AVS.04.04.01</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Barra de menú: se ve el nombre del usuario y su foto (inicial) -->
+  <header class="barra-menu">
+    <nav>
+      <a href="principal.html">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="index.html">Iniciar sesión</a>
+    </nav>
+    <div class="usuario-menu">
+      <!-- La inicial y el nombre los escribe app.js con los datos de la sesión -->
+      <div class="foto-perfil" id="fotoPerfil">U</div>
+      <span id="nombreUsuario">Usuario</span>
+      <button class="boton-salir" id="btnSalir" type="button">
+        Cerrar sesión
+      </button>
+    </div>
+  </header>
+
+  <main class="panel">
+    <h2 id="tituloPrincipal">Bienvenido a la aplicación</h2>
+    <p class="descripcion">
+      Esta es la pantalla principal. Solo se ve después de iniciar sesión.
+    </p>
+
+    <section id="productos">
+      <h2>Productos</h2>
+      <div class="productos">
+        <article class="producto">
+          <h3>Cuaderno profesional</h3>
+          <p>Cuaderno de 100 hojas, pasta dura.</p>
+          <p class="precio">$85.00</p>
+          <p>Existencia: 25</p>
+        </article>
+
+        <article class="producto">
+          <h3>Mochila escolar</h3>
+          <p>Mochila con dos compartimentos y bolsillo lateral.</p>
+          <p class="precio">$420.00</p>
+          <p>Existencia: 12</p>
+        </article>
+
+        <article class="producto">
+          <h3>Calculadora científica</h3>
+          <p>Calculadora con funciones trigonométricas.</p>
+          <p class="precio">$310.00</p>
+          <p>Existencia: 8</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    Víctor Manuel Ocampo Spíndola · 20253DS055 · Aplicaciones Web · UTEZ
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
